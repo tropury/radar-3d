@@ -1,0 +1,46 @@
+name: Atualizar vagas
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # todo dia às 07:00 (horário de Brasília)
+  workflow_dispatch:         # botão "Run workflow" para rodar na hora
+  push:
+    paths:
+      - "data/events.json"
+      - "data/contests.json"
+      - "scripts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-vagas
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Coletar vagas
+        run: python scripts/fetch_jobs.py
+
+      - name: Conferir os dados
+        run: python scripts/check.py
+
+      - name: Salvar se mudou
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/jobs.json
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Vagas atualizadas $(date -u +%Y-%m-%d)"
+            git push
+          fi

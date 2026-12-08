@@ -1,0 +1,533 @@
+{
+ "updated": "2026-12-08T17:40:02Z",
+ "sources": {
+  "cgconnect": {
+   "ok": true,
+   "lidas": 65
+  },
+  "remoteok": {
+   "ok": true,
+   "lidas": 100
+  },
+  "remotive": {
+   "ok": true,
+   "lidas": 15
+  },
+  "himalayas": {
+   "ok": true,
+   "lidas": 94
+  },
+  "wwr": {
+   "ok": true,
+   "lidas": 50
+  },
+  "jobicy": {
+   "ok": true,
+   "lidas": 53
+  }
+ },
+ "jobs": [
+  {
+   "title": "Architectural Visualization Specialist - AI",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/architectural-visualization-specialist-ai?utm_source=api",
+   "location": "United States",
+   "type": "Contractor",
+   "posted": "2026-12-02",
+   "salary": "USD 70–120/hourly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "Corona",
+    "ArchViz",
+    "Produto/Interiores",
+    "Unreal",
+    "IA",
+    "Fotorrealismo"
+   ],
+   "score": 100,
+   "first_seen": "2026-12-08",
+   "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Architectural & Interior…"
+  },
+  {
+   "title": "Senior Architectural Visualisation Artist (Freelance)",
+   "company": "The Boundary",
+   "url": "https://himalayas.app/companies/theboundary/jobs/senior-architectural-visualisation-artist-freelance?utm_source=api",
+   "location": "New Zealand",
+   "type": "Contractor",
+   "posted": "2026-11-19",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "Corona",
+    "3ds Max",
+    "ArchViz",
+    "Unreal",
+    "IA",
+    "Fotorrealismo"
+   ],
+   "score": 100,
+   "first_seen": "2026-12-08",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
+  },
+  {
+   "title": "Senior 3D Architectural Visualizers — 3ds Max & Corona",
+   "company": "Plus Render",
+   "url": "https://cgconnect.chaos.com/jobs/da3485dd-senior-3d-architectural-visualizers-3ds-max-corona",
+   "location": "Bilbao, ES",
+   "type": "Freelancer",
+   "posted": "2026-08-10",
+   "source": "CG Connect (Chaos)",
+   "source_key": "cgconnect",
+   "currency": null,
+   "currency_source": null,
+   "remote": false,
+   "tags": [
+    "Corona",
+    "3ds Max",
+    "ArchViz"
+   ],
+   "score": 100,
+   "first_seen": "2026-12-08",
+   "summary": ""
+  },
+  {
+   "title": "3D Visualizer",
+   "company": "Tejjy Inc.",
+   "url": "https://himalayas.app/companies/tejjy-inc/jobs/3d-visualizer?utm_source=api",
+   "location": "India",
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "Corona",
+    "3ds Max",
+    "Produto/Interiores"
+   ],
+   "score": 90,
+   "first_seen": "2026-12-08",
+   "summary": "This is a remote position. The 3D Visualizer will create state-of-the-classrendered3D views and walkthroughs – Interior and Exterior toshowcase Tejjy Inc. ’s services using high-quality BIM & construction licensed software strictly with the use of original images. Follow inputs f…"
+  },
+  {
+   "title": "3D Modeler",
+   "company": "Handshake",
+   "url": "https://himalayas.app/companies/handshake/jobs/3d-modeler?utm_source=api",
+   "location": "United States",
+   "type": "Part Time",
+   "posted": "2026-12-04",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "ArchViz",
+    "Produto/Interiores",
+    "Unreal"
+   ],
+   "score": 73,
+   "first_seen": "2026-12-08",
+   "summary": "Opportunity Overview Handshake is recruiting 3D artists with experience in 3D modeling and creation tools such as Blender to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within …"
+  },
+  {
+   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
+   "company": "INDG",
+   "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
+   "location": "Netherlands",
+   "type": "Contractor",
+   "posted": "2026-12-07",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "EUR",
+   "currency_source": "informada",
+   "tags": [
+    "3ds Max",
+    "Produto/Interiores",
+    "Photoshop",
+    "IA"
+   ],
+   "score": 72,
+   "first_seen": "2026-12-08",
+   "summary": "INDG creates digital twins and CGI content systems for global product brands. In our Automotive vertical, that means turning complex vehicle data into images and animations that can represent a car across configurators, launch campaigns, print, exhibitions, and promotional videos…"
+  },
+  {
+   "title": "3D 产品可视化设计师 / 3D Product Visualization Artist",
+   "company": "Kirin",
+   "url": "https://himalayas.app/companies/kirin/jobs/3d-3d-product-visualization-artist?utm_source=api",
+   "location": "Argentina, South Korea, United States",
+   "type": "Contractor",
+   "posted": "2026-11-24",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "Produto/Interiores"
+   ],
+   "score": 70,
+   "first_seen": "2026-12-08",
+   "summary": "我们正在招聘一名 3D 产品可视化设计师，为 AI 消费硬件制作高质量静帧、产品页面图、广告素材和发布视觉。你会从 CAD/STP、CMF 方向和不完整的设计输入出发，快速产出可信、精致、可复用的渲染资产。 工作职责 • 清理 CAD/STP 模型并建立适合渲染的场景、材质、灯光和摄像机。 • 制作白底产品图、生活方式场景、细节特写、分解图和电商 PDP 资产。 • 准确表达塑料、金属、玻璃、织物、半透明和表面处理。 • 根据工厂样品和反馈快速调整 CMF、比例和细节。 • 交付有组织的源文件、纹理和可复用场景。 任职要求 • 提供消费电子或产品可视化作…"
+  },
+  {
+   "title": "Technical 3D Artist, Simulation-Ready Assets & Digital Twins",
+   "company": "micro1",
+   "url": "https://himalayas.app/companies/micro1/jobs/technical-3d-artist-simulation-ready-assets-digital-twins?utm_source=api",
+   "location": "Worldwide",
+   "type": "Contractor",
+   "posted": "2026-12-01",
+   "salary": "USD 30–100/hourly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "3ds Max",
+    "Unreal"
+   ],
+   "score": 63,
+   "first_seen": "2026-12-08",
+   "summary": "Role Title: Technical 3D Artist, Simulation-Ready Assets & Digital Twins Role Type: Contractor. Location: Remote micro1 is engaging Technical 3D Artists to contribute to a customer's project focused on advanced simulation and artificial intelligence training. In this role, you'll…"
+  },
+  {
+   "title": "3D Generalist - AI Model Specialist",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-generalist-ai-model-specialist?utm_source=api",
+   "location": "United States",
+   "type": "Contractor",
+   "posted": "2026-12-01",
+   "salary": "USD 70–120/hourly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "3ds Max"
+   ],
+   "score": 55,
+   "first_seen": "2026-12-08",
+   "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Generalist: Modeling,…"
+  },
+  {
+   "title": "3D Generalist - Fully Remote | Up to $120/hr",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-generalist-fully-remote-up-to-120-hr?utm_source=api",
+   "location": "United States",
+   "type": "Full Time",
+   "posted": "2026-11-30",
+   "salary": "USD 70–120/hourly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "3ds Max"
+   ],
+   "score": 55,
+   "first_seen": "2026-12-08",
+   "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Generalist: Modeling,…"
+  },
+  {
+   "title": "Archviz Artist / AI Generalist",
+   "company": "Flux Real",
+   "url": "https://cgconnect.chaos.com/jobs/2ba859b6-archviz-artist-ai-generalist",
+   "location": "Coimbatore, IN",
+   "type": "Full-time",
+   "posted": "2026-08-20",
+   "source": "CG Connect (Chaos)",
+   "source_key": "cgconnect",
+   "currency": null,
+   "currency_source": null,
+   "remote": false,
+   "tags": [
+    "ArchViz"
+   ],
+   "score": 55,
+   "first_seen": "2026-12-08",
+   "summary": ""
+  },
+  {
+   "title": "3D Artist 1",
+   "company": "Marks Agency",
+   "url": "https://himalayas.app/companies/marks-agency/jobs/3d-artist-1?utm_source=api",
+   "location": "India",
+   "type": "Full Time",
+   "posted": "2026-11-30",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max",
+    "Photoshop",
+    "Fotorrealismo"
+   ],
+   "score": 53,
+   "first_seen": "2026-12-08",
+   "summary": "Primary focus Create precise models of customer products within the agreed time frame, based on technical drawings or the actual products Create Photo realistic renders Optimize digital files before sending it to client for review Strong understanding on how to accentuate the for…"
+  },
+  {
+   "title": "3D Modeler / 3D Generalist",
+   "company": "TalentCross",
+   "url": "https://himalayas.app/companies/talentcross/jobs/3d-modeler-3d-generalist?utm_source=api",
+   "location": "48 países (inclui Brasil)",
+   "type": "Full Time",
+   "posted": "2026-11-01",
+   "salary": "USD 1,500–2,500/monthly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "Produto/Interiores",
+    "Unreal"
+   ],
+   "score": 53,
+   "first_seen": "2026-12-08",
+   "summary": "3D Modeler / 3D Generalist Salary: $1,500–$2,500 USD/month Remote – LATAM-based candidates only TalentCross partners with US-based clients to connect LATAM talent with exciting global opportunities. We are currently looking for a 3D Modeler / 3D Generalist to join a fast-paced cr…"
+  },
+  {
+   "title": "Technical CGI Lead - Fashion",
+   "company": "INDG",
+   "url": "https://himalayas.app/companies/indg/jobs/technical-cgi-lead-fashion?utm_source=api",
+   "location": "Netherlands",
+   "type": "Full Time",
+   "posted": "2026-11-30",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "Produto/Interiores",
+    "Fotorrealismo"
+   ],
+   "score": 48,
+   "first_seen": "2026-12-08",
+   "summary": "At INDG , we create photoreal digital content for brands like Adidas, On Running, Puma, Wilson, and Hugo Boss. We're looking for a Technical CGI Lead to supervise and own the technical side of how we get there - across CGI, AI, pipeline, and process. You see the whole picture, fr…"
+  },
+  {
+   "title": "3D Render Artist",
+   "company": "Bold AI",
+   "url": "https://himalayas.app/companies/bold-ai/jobs/3d-render-artist?utm_source=api",
+   "location": "Canada",
+   "type": "Contractor",
+   "posted": "2026-11-21",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "Unreal",
+    "Fotorrealismo"
+   ],
+   "score": 48,
+   "first_seen": "2026-12-08",
+   "summary": "Company Overview: Bold AI is an AI transformation company. We help enterprises use AI to change how they work, get found inside AI answers, and create content at scale. We build the platforms that make it real. Role Overview: As a 3D Render Artist on Bold AI 's Flywheel team, you…"
+  },
+  {
+   "title": "3D Artist",
+   "company": "NEO GROUP",
+   "url": "https://himalayas.app/companies/neogroup-eu/jobs/3d-artist-9312063508?utm_source=api",
+   "location": "Belarus",
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max",
+    "Photoshop"
+   ],
+   "score": 48,
+   "first_seen": "2026-12-08",
+   "summary": "As part of our continued growth, Neo Group is recruiting on behalf of one of our local partners , leveraging our network of 1,400 talented professionals across 10+ countries. Together, we are committed to delivering innovative, data-driven solutions that empower our clients and f…"
+  },
+  {
+   "title": "CGI Lighting Artist",
+   "company": "Propelis",
+   "url": "https://himalayas.app/companies/propelis/jobs/cgi-lighting-artist?utm_source=api",
+   "location": "India",
+   "type": "Full Time",
+   "posted": "2026-12-06",
+   "salary": "INR 250,000–400,000/annual",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max"
+   ],
+   "score": 45,
+   "first_seen": "2026-12-08",
+   "summary": "Job Description: Essential Responsibilities, Accountabilities & Results Firm grasp on digital lighting techniques Ability to create photo-realistic materials/shaders Knowledge of how light reacts to a surface in the real world VRay knowledge a must Maya knowledge a must Previous …"
+  },
+  {
+   "title": "3D Artist (Full-time)",
+   "company": "Onboard",
+   "url": "https://himalayas.app/companies/onboard-io/jobs/3d-artist-full-time-2467341412?utm_source=api",
+   "location": "Tunisia",
+   "type": "Full Time",
+   "posted": "2026-11-21",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max"
+   ],
+   "score": 45,
+   "first_seen": "2026-12-08",
+   "summary": "The ideal candidates will thrive in a challenging, fast paced agile work environment requiring resilience, team collaboration, open communication, and a passion for crafting cool 3D content. You will be creating product manuals on our platform. That requires: · Create 3D models o…"
+  },
+  {
+   "title": "Rendering Artist",
+   "company": "Remote VA",
+   "url": "https://himalayas.app/companies/remote-va/jobs/rendering-artist?utm_source=api",
+   "location": "Philippines",
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "ArchViz"
+   ],
+   "score": 45,
+   "first_seen": "2026-12-08",
+   "summary": "Position: Rendering Artist Position Overview We are looking for a skilled Rendering Artist who can take existing Canva presentations and transform the concepts into professional, realistic designs and renderings using SketchUp, V-Ray, CAD, and Revit . The ideal candidate has stro…"
+  },
+  {
+   "title": "Freelance Senior Interior CGI Artist",
+   "company": "NAM Studio",
+   "url": "https://cgconnect.chaos.com/jobs/9d7d73bd-freelance-senior-interior-cgi-artist",
+   "location": "Paris, FR",
+   "type": "Freelancer",
+   "posted": "2026-08-14",
+   "source": "CG Connect (Chaos)",
+   "source_key": "cgconnect",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "remote": false,
+   "tags": [
+    "Produto/Interiores"
+   ],
+   "score": 43,
+   "first_seen": "2026-12-08",
+   "summary": ""
+  },
+  {
+   "title": "3D Environment Artist",
+   "company": "Streamline Studios",
+   "url": "https://himalayas.app/companies/streamline-studios/jobs/3d-environment-artist?utm_source=api",
+   "location": "Malaysia",
+   "type": "Contractor",
+   "posted": "2026-11-19",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max",
+    "Unreal",
+    "Photoshop"
+   ],
+   "score": 41,
+   "first_seen": "2026-12-08",
+   "summary": "About Us Streamline Media Group is a 25-year creative development studio specializing in full video game development, co-development, publishing, and interactive digital asset production. We have shipped titles across every major platform for clients, including Sony, Microsoft, a…"
+  },
+  {
+   "title": "Architecture Visualization Illustrator",
+   "company": "Filippo Bolognese Images",
+   "url": "https://cgconnect.chaos.com/jobs/e1f4723b-architecture-visualization-illustrator",
+   "location": "Milan, IT",
+   "type": "Freelancer",
+   "posted": "2026-10-02",
+   "source": "CG Connect (Chaos)",
+   "source_key": "cgconnect",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "remote": false,
+   "tags": [],
+   "score": 40,
+   "first_seen": "2026-12-08",
+   "summary": ""
+  },
+  {
+   "title": "3D Artist - Fully Remote | Upto $40/hr",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr-8405891110?utm_source=api",
+   "location": "107 países (inclui Brasil)",
+   "type": "Contractor",
+   "posted": "2026-12-01",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [],
+   "score": 35,
+   "first_seen": "2026-12-08",
+   "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users - Blen…"
+  },
+  {
+   "title": "Senior 3d Artist",
+   "company": "ARVORE",
+   "url": "https://himalayas.app/companies/arvore/jobs/senior-3d-artist?utm_source=api",
+   "location": "Brazil",
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "Photoshop"
+   ],
+   "score": 31,
+   "first_seen": "2026-12-08",
+   "summary": "We are ARVORE , a startup in the virtual reality content creation scene. Based out of Los Angeles and São Paulo, our studio creates, designs, produces and develops world-class interactive experiences and games for all current and future high-end immersive platforms, including vir…"
+  }
+ ]
+}
