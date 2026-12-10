@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:07:50Z",
+ "updated": "2026-12-10T00:32:28Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 15
+   "lidas": 13
   },
   "himalayas": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "wwr": {
    "ok": true,
-   "lidas": 50
+   "lidas": 54
   },
   "jobicy": {
    "ok": true,
-   "lidas": 53
+   "lidas": 60
   }
  },
  "jobs": [
@@ -78,27 +78,6 @@
    "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
   },
   {
-   "title": "Senior 3D Architectural Visualizers — 3ds Max & Corona",
-   "company": "Plus Render",
-   "url": "https://cgconnect.chaos.com/jobs/da3485dd-senior-3d-architectural-visualizers-3ds-max-corona",
-   "location": "Bilbao, ES",
-   "type": "Freelancer",
-   "posted": "2026-08-10",
-   "source": "CG Connect (Chaos)",
-   "source_key": "cgconnect",
-   "currency": null,
-   "currency_source": null,
-   "remote": false,
-   "tags": [
-    "Corona",
-    "3ds Max",
-    "ArchViz"
-   ],
-   "score": 100,
-   "first_seen": "2026-12-08",
-   "summary": ""
-  },
-  {
    "title": "3D Visualizer",
    "company": "Tejjy Inc.",
    "url": "https://himalayas.app/companies/tejjy-inc/jobs/3d-visualizer?utm_source=api",
@@ -142,29 +121,6 @@
    "score": 73,
    "first_seen": "2026-12-08",
    "summary": "Opportunity Overview Handshake is recruiting 3D artists with experience in 3D modeling and creation tools such as Blender to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within …"
-  },
-  {
-   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
-   "company": "INDG",
-   "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
-   "location": "Netherlands",
-   "type": "Contractor",
-   "posted": "2026-12-07",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "EUR",
-   "currency_source": "informada",
-   "tags": [
-    "3ds Max",
-    "Produto/Interiores",
-    "Photoshop",
-    "IA"
-   ],
-   "score": 72,
-   "first_seen": "2026-12-08",
-   "summary": "INDG creates digital twins and CGI content systems for global product brands. In our Automotive vertical, that means turning complex vehicle data into images and animations that can represent a car across configurators, launch campaigns, print, exhibitions, and promotional videos…"
   },
   {
    "title": "3D 产品可视化设计师 / 3D Product Visualization Artist",
