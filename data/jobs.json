@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:32:28Z",
+ "updated": "2026-12-11T03:00:00Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 13
+   "lidas": 14
   },
   "himalayas": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "jobicy": {
    "ok": true,
-   "lidas": 60
+   "lidas": 59
   }
  },
  "jobs": [
@@ -222,6 +222,27 @@
    "score": 55,
    "first_seen": "2026-12-08",
    "summary": ""
+  },
+  {
+   "title": "3D Artist (weapon skins)",
+   "company": "HyperHug",
+   "url": "https://jobicy.com/jobs/160283-3d-artist-weapon-skins",
+   "location": "Cyprus",
+   "type": "Full-Time",
+   "posted": "2026-12-10",
+   "salary": "",
+   "remote": true,
+   "source": "Jobicy",
+   "source_key": "jobicy",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "Photoshop"
+   ],
+   "score": 53,
+   "first_seen": "2026-12-11",
+   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile p…"
   },
   {
    "title": "3D Artist 1",
