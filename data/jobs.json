@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:00:00Z",
+ "updated": "2026-12-12T03:00:01Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,19 +11,19 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 14
+   "lidas": 13
   },
   "himalayas": {
    "ok": true,
-   "lidas": 94
+   "lidas": 95
   },
   "wwr": {
    "ok": true,
-   "lidas": 54
+   "lidas": 52
   },
   "jobicy": {
    "ok": true,
-   "lidas": 59
+   "lidas": 58
   }
  },
  "jobs": [
@@ -224,6 +224,27 @@
    "summary": ""
   },
   {
+   "title": "3D Modeler / 3D Generalist",
+   "company": "TalentCross",
+   "url": "https://himalayas.app/companies/talentcross/jobs/3d-modeler-3d-generalist?utm_source=api",
+   "location": "48 países (inclui Brasil)",
+   "type": "Full Time",
+   "posted": "2026-12-11",
+   "salary": "USD 1,500–2,500/monthly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "Produto/Interiores",
+    "Unreal"
+   ],
+   "score": 53,
+   "first_seen": "2026-12-08",
+   "summary": "3D Modeler / 3D Generalist Salary: $1,500–$2,500 USD/month Remote – LATAM-based candidates only TalentCross partners with US-based clients to connect LATAM talent with exciting global opportunities. We are currently looking for a 3D Modeler / 3D Generalist to join a fast-paced cr…"
+  },
+  {
    "title": "3D Artist (weapon skins)",
    "company": "HyperHug",
    "url": "https://jobicy.com/jobs/160283-3d-artist-weapon-skins",
@@ -265,27 +286,6 @@
    "score": 53,
    "first_seen": "2026-12-08",
    "summary": "Primary focus Create precise models of customer products within the agreed time frame, based on technical drawings or the actual products Create Photo realistic renders Optimize digital files before sending it to client for review Strong understanding on how to accentuate the for…"
-  },
-  {
-   "title": "3D Modeler / 3D Generalist",
-   "company": "TalentCross",
-   "url": "https://himalayas.app/companies/talentcross/jobs/3d-modeler-3d-generalist?utm_source=api",
-   "location": "48 países (inclui Brasil)",
-   "type": "Full Time",
-   "posted": "2026-11-01",
-   "salary": "USD 1,500–2,500/monthly",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "USD",
-   "currency_source": "informada",
-   "tags": [
-    "Produto/Interiores",
-    "Unreal"
-   ],
-   "score": 53,
-   "first_seen": "2026-12-08",
-   "summary": "3D Modeler / 3D Generalist Salary: $1,500–$2,500 USD/month Remote – LATAM-based candidates only TalentCross partners with US-based clients to connect LATAM talent with exciting global opportunities. We are currently looking for a 3D Modeler / 3D Generalist to join a fast-paced cr…"
   },
   {
    "title": "Technical CGI Lead - Fashion",
