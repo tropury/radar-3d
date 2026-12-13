@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:00:01Z",
+ "updated": "2026-12-13T01:46:07Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,19 +11,19 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 13
+   "lidas": 12
   },
   "himalayas": {
    "ok": true,
-   "lidas": 95
+   "lidas": 97
   },
   "wwr": {
    "ok": true,
-   "lidas": 52
+   "lidas": 54
   },
   "jobicy": {
    "ok": true,
-   "lidas": 58
+   "lidas": 53
   }
  },
  "jobs": [
@@ -121,6 +121,29 @@
    "score": 73,
    "first_seen": "2026-12-08",
    "summary": "Opportunity Overview Handshake is recruiting 3D artists with experience in 3D modeling and creation tools such as Blender to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within …"
+  },
+  {
+   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
+   "company": "INDG",
+   "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
+   "location": "Netherlands",
+   "type": "Contractor",
+   "posted": "2026-12-12",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "EUR",
+   "currency_source": "informada",
+   "tags": [
+    "3ds Max",
+    "Produto/Interiores",
+    "Photoshop",
+    "IA"
+   ],
+   "score": 72,
+   "first_seen": "2026-12-13",
+   "summary": "INDG creates digital twins and CGI content systems for global product brands. In our Automotive vertical, that means turning complex vehicle data into images and animations that can represent a car across configurators, launch campaigns, print, exhibitions, and promotional videos…"
   },
   {
    "title": "3D 产品可视化设计师 / 3D Product Visualization Artist",
@@ -409,25 +432,6 @@
    "score": 45,
    "first_seen": "2026-12-08",
    "summary": "Position: Rendering Artist Position Overview We are looking for a skilled Rendering Artist who can take existing Canva presentations and transform the concepts into professional, realistic designs and renderings using SketchUp, V-Ray, CAD, and Revit . The ideal candidate has stro…"
-  },
-  {
-   "title": "Freelance Senior Interior CGI Artist",
-   "company": "NAM Studio",
-   "url": "https://cgconnect.chaos.com/jobs/9d7d73bd-freelance-senior-interior-cgi-artist",
-   "location": "Paris, FR",
-   "type": "Freelancer",
-   "posted": "2026-08-14",
-   "source": "CG Connect (Chaos)",
-   "source_key": "cgconnect",
-   "currency": "EUR",
-   "currency_source": "estimada",
-   "remote": false,
-   "tags": [
-    "Produto/Interiores"
-   ],
-   "score": 43,
-   "first_seen": "2026-12-08",
-   "summary": ""
   },
   {
    "title": "3D Environment Artist",
