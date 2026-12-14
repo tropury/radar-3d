@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:46:07Z",
+ "updated": "2026-12-14T01:32:21Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -15,15 +15,15 @@
   },
   "himalayas": {
    "ok": true,
-   "lidas": 97
+   "lidas": 96
   },
   "wwr": {
    "ok": true,
-   "lidas": 54
+   "lidas": 56
   },
   "jobicy": {
    "ok": true,
-   "lidas": 53
+   "lidas": 50
   }
  },
  "jobs": [
@@ -128,7 +128,7 @@
    "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
    "location": "Netherlands",
    "type": "Contractor",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "salary": "",
    "remote": true,
    "source": "Himalayas",
