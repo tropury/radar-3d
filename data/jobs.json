@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T12:39:54Z",
+ "updated": "2026-12-15T07:16:56Z",
  "sources": {
   "cgconnect": {
    "ok": true,
-   "lidas": 65
+   "lidas": 64
   },
   "remoteok": {
    "ok": true,
@@ -15,15 +15,15 @@
   },
   "himalayas": {
    "ok": true,
-   "lidas": 96
+   "lidas": 95
   },
   "wwr": {
    "ok": true,
-   "lidas": 56
+   "lidas": 50
   },
   "jobicy": {
    "ok": true,
-   "lidas": 48
+   "lidas": 43
   }
  },
  "jobs": [
@@ -121,29 +121,6 @@
    "score": 73,
    "first_seen": "2026-12-08",
    "summary": "Opportunity Overview Handshake is recruiting 3D artists with experience in 3D modeling and creation tools such as Blender to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within …"
-  },
-  {
-   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
-   "company": "INDG",
-   "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
-   "location": "Netherlands",
-   "type": "Contractor",
-   "posted": "2026-12-13",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "EUR",
-   "currency_source": "informada",
-   "tags": [
-    "3ds Max",
-    "Produto/Interiores",
-    "Photoshop",
-    "IA"
-   ],
-   "score": 72,
-   "first_seen": "2026-12-13",
-   "summary": "INDG creates digital twins and CGI content systems for global product brands. In our Automotive vertical, that means turning complex vehicle data into images and animations that can represent a car across configurators, launch campaigns, print, exhibitions, and promotional videos…"
   },
   {
    "title": "3D 产品可视化设计师 / 3D Product Visualization Artist",
@@ -471,24 +448,6 @@
    "score": 40,
    "first_seen": "2026-12-08",
    "summary": ""
-  },
-  {
-   "title": "3D Artist - Fully Remote | Upto $40/hr",
-   "company": "Mercor",
-   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr-8405891110?utm_source=api",
-   "location": "107 países (inclui Brasil)",
-   "type": "Contractor",
-   "posted": "2026-12-01",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "USD",
-   "currency_source": "informada",
-   "tags": [],
-   "score": 35,
-   "first_seen": "2026-12-08",
-   "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users - Blen…"
   },
   {
    "title": "Senior 3d Artist",
