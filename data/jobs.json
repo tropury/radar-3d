@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:16:56Z",
+ "updated": "2026-12-16T04:38:13Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 12
+   "lidas": 11
   },
   "himalayas": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "jobicy": {
    "ok": true,
-   "lidas": 43
+   "lidas": 31
   }
  },
  "jobs": [
@@ -288,6 +288,27 @@
    "summary": "Primary focus Create precise models of customer products within the agreed time frame, based on technical drawings or the actual products Create Photo realistic renders Optimize digital files before sending it to client for review Strong understanding on how to accentuate the for…"
   },
   {
+   "title": "3D Artist",
+   "company": "NEO GROUP",
+   "url": "https://himalayas.app/companies/neogroup-eu/jobs/3d-artist-9312063508?utm_source=api",
+   "location": "Belarus",
+   "type": "Full Time",
+   "posted": "2026-12-15",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max",
+    "Photoshop"
+   ],
+   "score": 48,
+   "first_seen": "2026-12-08",
+   "summary": "As part of our continued growth, Neo Group is recruiting on behalf of one of our local partners , leveraging our network of 1,400 talented professionals across 10+ countries. Together, we are committed to delivering innovative, data-driven solutions that empower our clients and f…"
+  },
+  {
    "title": "Technical CGI Lead - Fashion",
    "company": "INDG",
    "url": "https://himalayas.app/companies/indg/jobs/technical-cgi-lead-fashion?utm_source=api",
@@ -328,27 +349,6 @@
    "score": 48,
    "first_seen": "2026-12-08",
    "summary": "Company Overview: Bold AI is an AI transformation company. We help enterprises use AI to change how they work, get found inside AI answers, and create content at scale. We build the platforms that make it real. Role Overview: As a 3D Render Artist on Bold AI 's Flywheel team, you…"
-  },
-  {
-   "title": "3D Artist",
-   "company": "NEO GROUP",
-   "url": "https://himalayas.app/companies/neogroup-eu/jobs/3d-artist-9312063508?utm_source=api",
-   "location": "Belarus",
-   "type": "Full Time",
-   "posted": "2026-11-19",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": null,
-   "currency_source": null,
-   "tags": [
-    "3ds Max",
-    "Photoshop"
-   ],
-   "score": 48,
-   "first_seen": "2026-12-08",
-   "summary": "As part of our continued growth, Neo Group is recruiting on behalf of one of our local partners , leveraging our network of 1,400 talented professionals across 10+ countries. Together, we are committed to delivering innovative, data-driven solutions that empower our clients and f…"
   },
   {
    "title": "CGI Lighting Artist",
