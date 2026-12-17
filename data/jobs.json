@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:45:22Z",
+ "updated": "2026-12-17T16:14:16Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "jobicy": {
    "ok": true,
-   "lidas": 30
+   "lidas": 34
   }
  },
  "jobs": [
@@ -245,27 +245,6 @@
    "summary": "3D Modeler / 3D Generalist Salary: $1,500–$2,500 USD/month Remote – LATAM-based candidates only TalentCross partners with US-based clients to connect LATAM talent with exciting global opportunities. We are currently looking for a 3D Modeler / 3D Generalist to join a fast-paced cr…"
   },
   {
-   "title": "3D Artist (weapon skins)",
-   "company": "HyperHug",
-   "url": "https://jobicy.com/jobs/160283-3d-artist-weapon-skins",
-   "location": "Cyprus",
-   "type": "Full-Time",
-   "posted": "2026-12-10",
-   "salary": "",
-   "remote": true,
-   "source": "Jobicy",
-   "source_key": "jobicy",
-   "currency": "EUR",
-   "currency_source": "estimada",
-   "tags": [
-    "3ds Max",
-    "Photoshop"
-   ],
-   "score": 53,
-   "first_seen": "2026-12-11",
-   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile p…"
-  },
-  {
    "title": "3D Artist 1",
    "company": "Marks Agency",
    "url": "https://himalayas.app/companies/marks-agency/jobs/3d-artist-1?utm_source=api",
@@ -448,26 +427,6 @@
    "score": 40,
    "first_seen": "2026-12-08",
    "summary": ""
-  },
-  {
-   "title": "Senior 3d Artist",
-   "company": "ARVORE",
-   "url": "https://himalayas.app/companies/arvore/jobs/senior-3d-artist?utm_source=api",
-   "location": "Brazil",
-   "type": "Full Time",
-   "posted": "2026-11-19",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": null,
-   "currency_source": null,
-   "tags": [
-    "Photoshop"
-   ],
-   "score": 31,
-   "first_seen": "2026-12-08",
-   "summary": "We are ARVORE , a startup in the virtual reality content creation scene. Based out of Los Angeles and São Paulo, our studio creates, designs, produces and develops world-class interactive experiences and games for all current and future high-end immersive platforms, including vir…"
   }
  ]
 }
