@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:14:16Z",
+ "updated": "2026-12-18T16:01:54Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,15 +11,15 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 12
+   "lidas": 13
   },
   "himalayas": {
    "ok": true,
-   "lidas": 95
+   "lidas": 96
   },
   "wwr": {
    "ok": true,
-   "lidas": 48
+   "lidas": 44
   },
   "jobicy": {
    "ok": true,
@@ -427,6 +427,24 @@
    "score": 40,
    "first_seen": "2026-12-08",
    "summary": ""
+  },
+  {
+   "title": "3D Artist - Fully Remote | Upto $40/hr",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr-5187093162?utm_source=api",
+   "location": "107 países (inclui Brasil)",
+   "type": "Contractor",
+   "posted": "2026-12-18",
+   "salary": "USD 30–40/hourly",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [],
+   "score": 35,
+   "first_seen": "2026-12-18",
+   "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users - Blen…"
   }
  ]
 }
