@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:01:54Z",
+ "updated": "2026-12-19T15:20:05Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "remoteok": {
    "ok": true,
-   "lidas": 100
+   "lidas": 99
   },
   "remotive": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "wwr": {
    "ok": true,
-   "lidas": 44
+   "lidas": 43
   },
   "jobicy": {
    "ok": true,
@@ -144,27 +144,6 @@
    "summary": "我们正在招聘一名 3D 产品可视化设计师，为 AI 消费硬件制作高质量静帧、产品页面图、广告素材和发布视觉。你会从 CAD/STP、CMF 方向和不完整的设计输入出发，快速产出可信、精致、可复用的渲染资产。 工作职责 • 清理 CAD/STP 模型并建立适合渲染的场景、材质、灯光和摄像机。 • 制作白底产品图、生活方式场景、细节特写、分解图和电商 PDP 资产。 • 准确表达塑料、金属、玻璃、织物、半透明和表面处理。 • 根据工厂样品和反馈快速调整 CMF、比例和细节。 • 交付有组织的源文件、纹理和可复用场景。 任职要求 • 提供消费电子或产品可视化作…"
   },
   {
-   "title": "Technical 3D Artist, Simulation-Ready Assets & Digital Twins",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/technical-3d-artist-simulation-ready-assets-digital-twins?utm_source=api",
-   "location": "Worldwide",
-   "type": "Contractor",
-   "posted": "2026-12-01",
-   "salary": "USD 30–100/hourly",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "USD",
-   "currency_source": "informada",
-   "tags": [
-    "3ds Max",
-    "Unreal"
-   ],
-   "score": 63,
-   "first_seen": "2026-12-08",
-   "summary": "Role Title: Technical 3D Artist, Simulation-Ready Assets & Digital Twins Role Type: Contractor. Location: Remote micro1 is engaging Technical 3D Artists to contribute to a customer's project focused on advanced simulation and artificial intelligence training. In this role, you'll…"
-  },
-  {
    "title": "3D Generalist - AI Model Specialist",
    "company": "Mercor",
    "url": "https://himalayas.app/companies/mercor/jobs/3d-generalist-ai-model-specialist?utm_source=api",
@@ -203,25 +182,6 @@
    "score": 55,
    "first_seen": "2026-12-08",
    "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Generalist: Modeling,…"
-  },
-  {
-   "title": "Archviz Artist / AI Generalist",
-   "company": "Flux Real",
-   "url": "https://cgconnect.chaos.com/jobs/2ba859b6-archviz-artist-ai-generalist",
-   "location": "Coimbatore, IN",
-   "type": "Full-time",
-   "posted": "2026-08-20",
-   "source": "CG Connect (Chaos)",
-   "source_key": "cgconnect",
-   "currency": null,
-   "currency_source": null,
-   "remote": false,
-   "tags": [
-    "ArchViz"
-   ],
-   "score": 55,
-   "first_seen": "2026-12-08",
-   "summary": ""
   },
   {
    "title": "3D Modeler / 3D Generalist",
@@ -427,6 +387,26 @@
    "score": 40,
    "first_seen": "2026-12-08",
    "summary": ""
+  },
+  {
+   "title": "2D/3D Artist, Stylized Assets for AI Training (USD 6/task)",
+   "company": "RustLabs",
+   "url": "https://himalayas.app/companies/rustlabs/jobs/2d-3d-artist-stylized-assets-for-ai-training-usd-6-task?utm_source=api",
+   "location": "12 países (inclui Brasil)",
+   "type": "Contractor",
+   "posted": "2026-11-21",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "Photoshop"
+   ],
+   "score": 38,
+   "first_seen": "2026-12-19",
+   "summary": "RustLabs is hiring creative 2D and 3D artists to make stylized, material-driven visual assets used to train AI image models. What you will do Create high-quality 2D and 3D assets from written concepts Combine digital precision with handcrafted-looking textures and finishes Pay cl…"
   },
   {
    "title": "3D Artist - Fully Remote | Upto $40/hr",
