@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:20:05Z",
+ "updated": "2026-12-20T15:31:33Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 13
+   "lidas": 14
   },
   "himalayas": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "wwr": {
    "ok": true,
-   "lidas": 43
+   "lidas": 39
   },
   "jobicy": {
    "ok": true,
@@ -142,6 +142,27 @@
    "score": 70,
    "first_seen": "2026-12-08",
    "summary": "我们正在招聘一名 3D 产品可视化设计师，为 AI 消费硬件制作高质量静帧、产品页面图、广告素材和发布视觉。你会从 CAD/STP、CMF 方向和不完整的设计输入出发，快速产出可信、精致、可复用的渲染资产。 工作职责 • 清理 CAD/STP 模型并建立适合渲染的场景、材质、灯光和摄像机。 • 制作白底产品图、生活方式场景、细节特写、分解图和电商 PDP 资产。 • 准确表达塑料、金属、玻璃、织物、半透明和表面处理。 • 根据工厂样品和反馈快速调整 CMF、比例和细节。 • 交付有组织的源文件、纹理和可复用场景。 任职要求 • 提供消费电子或产品可视化作…"
+  },
+  {
+   "title": "3D Visualization & Spatial Designer Job (Remote, Remote, US)",
+   "company": "Armstrong World Industries",
+   "url": "https://himalayas.app/companies/armstrong-world-industries/jobs/3d-visualization-spatial-designer-job-remote-remote-us?utm_source=api",
+   "location": "United States",
+   "type": "Full Time",
+   "posted": "2026-12-20",
+   "salary": "USD 65,000–80,000/annual",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "USD",
+   "currency_source": "informada",
+   "tags": [
+    "Produto/Interiores",
+    "Fotorrealismo"
+   ],
+   "score": 60,
+   "first_seen": "2026-12-20",
+   "summary": "Primary location: Remote or Lancaster, PA Relocation offered: No Employment status: Full-Time Travel: <10% Non-compete: No Location: Fully remote or in Lancaster, PA if close to headquarters The estimated base salary range for this role is $65,000 to $80,000 per year. Individual …"
   },
   {
    "title": "3D Generalist - AI Model Specialist",
@@ -387,26 +408,6 @@
    "score": 40,
    "first_seen": "2026-12-08",
    "summary": ""
-  },
-  {
-   "title": "2D/3D Artist, Stylized Assets for AI Training (USD 6/task)",
-   "company": "RustLabs",
-   "url": "https://himalayas.app/companies/rustlabs/jobs/2d-3d-artist-stylized-assets-for-ai-training-usd-6-task?utm_source=api",
-   "location": "12 países (inclui Brasil)",
-   "type": "Contractor",
-   "posted": "2026-11-21",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "USD",
-   "currency_source": "informada",
-   "tags": [
-    "Photoshop"
-   ],
-   "score": 38,
-   "first_seen": "2026-12-19",
-   "summary": "RustLabs is hiring creative 2D and 3D artists to make stylized, material-driven visual assets used to train AI image models. What you will do Create high-quality 2D and 3D assets from written concepts Combine digital precision with handcrafted-looking textures and finishes Pay cl…"
   },
   {
    "title": "3D Artist - Fully Remote | Upto $40/hr",
