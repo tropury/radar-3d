@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:07:23Z",
+ "updated": "2026-12-21T19:38:55Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "wwr": {
    "ok": true,
-   "lidas": 40
+   "lidas": 35
   },
   "jobicy": {
    "ok": true,
-   "lidas": 33
+   "lidas": 34
   }
  },
  "jobs": [
