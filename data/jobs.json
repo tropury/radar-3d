@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:31:33Z",
+ "updated": "2026-12-21T12:07:23Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "remotive": {
    "ok": true,
-   "lidas": 14
+   "lidas": 13
   },
   "himalayas": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "wwr": {
    "ok": true,
-   "lidas": 39
+   "lidas": 40
   },
   "jobicy": {
    "ok": true,
-   "lidas": 34
+   "lidas": 33
   }
  },
  "jobs": [
@@ -121,6 +121,29 @@
    "score": 73,
    "first_seen": "2026-12-08",
    "summary": "Opportunity Overview Handshake is recruiting 3D artists with experience in 3D modeling and creation tools such as Blender to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within …"
+  },
+  {
+   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
+   "company": "INDG",
+   "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
+   "location": "Netherlands",
+   "type": "Contractor",
+   "posted": "2026-12-20",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": "EUR",
+   "currency_source": "informada",
+   "tags": [
+    "3ds Max",
+    "Produto/Interiores",
+    "Photoshop",
+    "IA"
+   ],
+   "score": 72,
+   "first_seen": "2026-12-21",
+   "summary": "INDG creates digital twins and CGI content systems for global product brands. In our Automotive vertical, that means turning complex vehicle data into images and animations that can represent a car across configurators, launch campaigns, print, exhibitions, and promotional videos…"
   },
   {
    "title": "3D 产品可视化设计师 / 3D Product Visualization Artist",
