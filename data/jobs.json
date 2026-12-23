@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:22:13Z",
+ "updated": "2026-12-23T16:59:07Z",
  "sources": {
   "cgconnect": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "remoteok": {
    "ok": true,
-   "lidas": 99
+   "lidas": 100
   },
   "remotive": {
    "ok": true,
-   "lidas": 13
+   "lidas": 12
   },
   "himalayas": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "wwr": {
    "ok": true,
-   "lidas": 33
+   "lidas": 36
   },
   "jobicy": {
    "ok": true,
-   "lidas": 28
+   "lidas": 32
   }
  },
  "jobs": [
