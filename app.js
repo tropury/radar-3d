@@ -128,11 +128,10 @@ function renderResumo() {
 }
 
 function renderFontes() {
-  const NOMES = { cgconnect: ["CG Connect (Chaos)", "https://cgconnect.chaos.com/jobs"], remoteok: ["RemoteOK", "https://remoteok.com"], remotive: ["Remotive", "https://remotive.com"], himalayas: ["Himalayas", "https://himalayas.app"], wwr: ["We Work Remotely", "https://weworkremotely.com"], jobicy: ["Jobicy", "https://jobicy.com"] };
   const src = state.meta.sources || {};
-  $("#l-fontes").innerHTML = Object.entries(NOMES).map(([k, [n, u]]) => {
-    const s = src[k];
-    const st = !s ? "—" : s.ok ? `<span class="st-ok">ok · ${s.lidas} lidas</span>` : `<span class="st-err">falhou na última coleta</span>`;
+  $("#l-fontes").innerHTML = Object.entries(src).map(([k, s]) => {
+    const n = esc(s.nome || k), u = esc(s.site || "#");
+    const st = s.ok ? `<span class="st-ok">ok · ${s.lidas} lidas</span>` : `<span class="st-err">falhou na última coleta</span>`;
     const kept = state.jobs.filter((j) => j.source_key === k).length;
     return `<div class="src"><a href="${u}" target="_blank" rel="noopener">${n}</a><span>${kept} na lista</span>${st}</div>`;
   }).join("");

@@ -6,11 +6,15 @@ Uso: python scripts/fetch_jobs.py
 import html
 import json
 import re
+import socket
 import sys
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -70,6 +74,7 @@ EUR_COUNTRIES = ("germany", "france", "spain", "italy", "netherlands", "portugal
 USD_PLACES = ("united states", "usa", "us", "u.s.", "new york", "miami", "los angeles",
               "san francisco", "chicago", "texas", "florida", "california", "seattle", "boston",
               "americas", "north america", "dubai", "uae")
+OTHER_DOLLARS = {"new zealand": "NZD", "australia": "AUD", "canada": "CAD", "singapore": "SGD", "hong kong": "HKD"}
 GBP_PLACES = ("united kingdom", "uk", "london", "england", "scotland", "manchester")
 
 
@@ -86,7 +91,13 @@ def detect_currency(text, location, explicit=None):
         return "EUR", "informada"
     if re.search(r"£|\bgbp\b", t, re.I):
         return "GBP", "informada"
-    if re.search(r"\busd\b|us\$|\$\s?\d", t, re.I):
+    if re.search(r"\busd\b|\bus\$", t, re.I):
+        return "USD", "informada"
+    if re.search(r"\$\s?\d", t):
+        # "$" sozinho e a moeda local em paises com dolar proprio
+        for place, cur in OTHER_DOLLARS.items():
+            if place in location.lower():
+                return cur, "informada"
         return "USD", "informada"
     if "países" in location:
         return None, None
@@ -136,10 +147,22 @@ def score_job(job):
 
 # ---------------------------------------------------------------- fontes
 
-def get(url, timeout=30):
+# Tenta IPv4 antes: onde o IPv6 nao funciona, o Python esperaria cada endereco falhar.
+_getaddrinfo = socket.getaddrinfo
+socket.getaddrinfo = lambda *a, **k: sorted(_getaddrinfo(*a, **k), key=lambda r: r[0] != socket.AF_INET)
+
+
+def get(url, timeout=15, total=60):
+    """Baixa a pagina. `total` corta sites que respondem aos pouquinhos sem nunca acabar."""
+    end = time.monotonic() + total
     req = urllib.request.Request(url, headers=UA)
+    parts = []
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", errors="replace")
+        while chunk := r.read1(65536):
+            parts.append(chunk)
+            if time.monotonic() > end:
+                raise TimeoutError(f"passou de {total}s")
+    return b"".join(parts).decode("utf-8", errors="replace")
 
 
 def iso(dt):
@@ -276,10 +299,135 @@ def from_jobicy():
     return jobs
 
 
-SOURCES = [from_cgconnect, from_remoteok, from_remotive, from_himalayas, from_wwr, from_jobicy]
+def from_artstation():
+    jobs = []
+    for page in range(1, 6):
+        data = json.loads(get(f"https://www.artstation.com/api/v2/jobs/public/jobs.json?page={page}&per_page=50"))
+        rows = data.get("data", [])
+        for j in rows:
+            desc = norm(f"{j.get('description') or ''} {j.get('skills') or ''}")
+            # o site e quase todo de jogos: so passa o que nao fala de jogos
+            if re.search(r"\bgam(e|es|ing|eplay)\b", f"{j['title']} {desc} {j.get('about') or ''}", re.I):
+                continue
+            sr = j.get("salary_range") or {}
+            sal = ""
+            if sr.get("min_salary"):
+                periodo = {"one_time": "projeto", "yearly": "ano", "monthly": "mês", "hourly": "hora"}.get(sr.get("period"), sr.get("period") or "")
+                sal = f"{sr.get('currency') or ''} {sr['min_salary']:,}" + (f"–{sr['max_salary']:,}" if sr.get("max_salary") else "+") + f"/{periodo}"
+            locs = [(x.get("locality") or {}).get("country_name") or "" for x in j.get("recruitment_localities") or []]
+            jobs.append({
+                "title": norm(j["title"]), "company": norm(j.get("company_name")),
+                "url": f"https://www.artstation.com/jobs/{j['hash_id']}",
+                "location": ", ".join(dict.fromkeys(x for x in locs if x)) or ("Remote" if j.get("work_remotely") else ""),
+                "type": (j.get("job_type") or "").replace("_", " "),
+                "posted": j["created_at"][:10], "salary": sal, "description": desc[:4000],
+                "remote": bool(j.get("work_remotely")),
+                "explicit_currency": sr.get("currency") if sal else None, "source": "ArtStation",
+            })
+        if len(rows) < 50:
+            break
+        time.sleep(1)
+    return jobs
+
+
+# ---- estudios: leem a API publica do sistema de vagas de cada um.
+# Para incluir outro estudio, acrescente uma linha em STUDIOS.
+
+def read_recruitee(slug, name):
+    jobs = []
+    for j in json.loads(get(f"https://{slug}.recruitee.com/api/offers/"))["offers"]:
+        sal = j.get("salary") or {}
+        txt = f"{sal.get('currency') or ''} {sal['min']}–{sal.get('max') or ''}/{sal.get('period') or ''}" if sal.get("min") else ""
+        jobs.append({
+            "title": norm(j["title"]), "url": j["careers_url"],
+            "location": ", ".join(x for x in (j.get("city"), j.get("country")) if x),
+            "type": "banco de talentos" if "talent pool" in j["title"].lower() else "",
+            "posted": (j.get("published_at") or j["created_at"])[:10], "salary": txt,
+            "description": norm(f"{j.get('description') or ''} {j.get('requirements') or ''}"),
+            "remote": bool(j.get("remote")), "explicit_currency": sal.get("currency") if txt else None,
+        })
+    return jobs
+
+
+def read_teamtailor(host, name):
+    jobs = []
+    root = ET.fromstring(get(f"https://{host}.teamtailor.com/jobs.rss"))
+    for it in root.iter("item"):
+        locs = []
+        for loc in it.findall(".//{*}location"):
+            locs += [e.text.strip() for tag in ("{*}city", "{*}country") for e in loc.findall(tag) if e.text]
+        jobs.append({
+            "title": norm(it.findtext("title")), "url": it.findtext("link").strip(),
+            "location": ", ".join(dict.fromkeys(locs)), "type": "",
+            "posted": iso(parsedate_to_datetime(it.findtext("pubDate"))),
+            "description": norm(it.findtext("description")),
+            "remote": it.findtext("remoteStatus") == "fully",
+        })
+    return jobs
+
+
+def read_greenhouse(slug, name):
+    return [{
+        "title": norm(j["title"]), "url": j["absolute_url"],
+        "location": norm((j.get("location") or {}).get("name")), "type": "",
+        "posted": (j.get("first_published") or j["updated_at"])[:10],
+        "description": norm(html.unescape(j.get("content") or "")),
+    } for j in json.loads(get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true"))["jobs"]]
+
+
+def read_workable(slug, name):
+    return [{
+        "title": norm(j["title"]), "url": j["url"],
+        "location": ", ".join(x for x in (j.get("city"), j.get("country")) if x),
+        "type": j.get("employment_type") or "",
+        "posted": (j.get("published_on") or j["created_at"])[:10],
+        "description": norm(j.get("description")), "remote": bool(j.get("telecommuting")),
+    } for j in json.loads(get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true"))["jobs"]]
+
+
+STUDIO_MAX_AGE = 365  # a API so lista vaga ainda aberta, entao a idade importa menos
+STUDIOS = [
+    # (leitor, identificador, nome, site)
+    (read_teamtailor, "theboundary", "The Boundary", "https://theboundary.teamtailor.com/jobs"),
+    (read_recruitee, "indg", "INDG", "https://jobs.indg.com"),
+    (read_greenhouse, "journey", "Journey", "https://job-boards.greenhouse.io/journey"),
+    (read_greenhouse, "oliver", "OLIVER", "https://job-boards.greenhouse.io/oliver"),
+    (read_greenhouse, "unispace", "Unispace", "https://job-boards.greenhouse.io/unispace"),
+    (read_teamtailor, "slantis.na", "slantis", "https://slantis.na.teamtailor.com/jobs"),
+    (read_workable, "utopia-life-worth-living", "Utopia", "https://apply.workable.com/utopia-life-worth-living/"),
+]
+
+
+def studio_source(reader, slug, name):
+    def run():
+        jobs = reader(slug, name)
+        for j in jobs:
+            j.update(company=name, source=f"{name} (site do estúdio)", max_age=STUDIO_MAX_AGE,
+                     description=j["description"][:4000])
+        return jobs
+    return run
+
+
+# (chave, nome, site, funcao). Estudios primeiro: se a mesma vaga aparecer
+# tambem num agregador, fica o link direto do estudio.
+SOURCES = [(slug, name, site, studio_source(rd, slug, name)) for rd, slug, name, site in STUDIOS] + [
+    ("cgconnect", "CG Connect (Chaos)", "https://cgconnect.chaos.com/jobs", from_cgconnect),
+    ("artstation", "ArtStation", "https://www.artstation.com/jobs", from_artstation),
+    ("remoteok", "RemoteOK", "https://remoteok.com", from_remoteok),
+    ("remotive", "Remotive", "https://remotive.com", from_remotive),
+    ("himalayas", "Himalayas", "https://himalayas.app", from_himalayas),
+    ("wwr", "We Work Remotely", "https://weworkremotely.com", from_wwr),
+    ("jobicy", "Jobicy", "https://jobicy.com", from_jobicy),
+]
+STUDIO_KEYS = {slug for _, slug, _, _ in STUDIOS}
+KEEP_DAYS = {"cgconnect": 120, **dict.fromkeys(STUDIO_KEYS, STUDIO_MAX_AGE)}
 
 
 # ---------------------------------------------------------------- principal
+
+def job_key(j):
+    return j["title"].lower(), j["company"].lower()
+
 
 def main():
     old = {}
@@ -290,28 +438,31 @@ def main():
             old = {}
 
     collected, status = [], {}
-    for fn in SOURCES:
-        name = fn.__name__.replace("from_", "")
-        try:
-            got = fn()
-            for j in got:
-                j["source_key"] = name
-            collected += got
-            status[name] = {"ok": True, "lidas": len(got)}
-        except Exception as e:  # uma fonte fora do ar nao derruba as outras
-            status[name] = {"ok": False, "erro": str(e)[:200]}
-        print(name, status[name], file=sys.stderr)
+    old_keys = {job_key(j): j for j in old.values()}
+    with ThreadPoolExecutor(len(SOURCES)) as pool:  # cada fonte e um site diferente
+        running = [(src, pool.submit(src[3])) for src in SOURCES]
+        for (name, label, site, _), task in running:
+            status[name] = {"nome": label, "site": site}
+            try:
+                got = task.result()
+                for j in got:
+                    j["source_key"] = name
+                collected += got
+                status[name].update(ok=True, lidas=len(got))
+            except Exception as e:  # uma fonte fora do ar nao derruba as outras
+                status[name].update(ok=False, erro=str(e)[:200])
+            print(name, status[name], file=sys.stderr)
 
-    limit = iso(NOW - timedelta(days=MAX_AGE_DAYS))
-    result, seen = {}, set()
+    result, seen = {}, {}
     for j in collected:
         lim = iso(NOW - timedelta(days=j.pop("max_age", MAX_AGE_DAYS)))
         if not j.get("url") or not j.get("title") or j["posted"] < lim:
             continue
-        key = (j["title"].lower(), j["company"].lower())
-        if key in seen:
+        key = job_key(j)
+        # o mesmo cargo em outra cidade do mesmo estudio e outra vaga; no resto e repeticao
+        if key in seen and not (seen[key] == j["source_key"] and j["source_key"] in STUDIO_KEYS):
             continue
-        seen.add(key)
+        seen.setdefault(key, j["source_key"])
         places = [x for x in j.get("location", "").split(",") if x.strip()]
         if len(places) > 4:
             j["location"] = f"{len(places)} países (inclui {'Brasil' if 'Brazil' in j['location'] else places[0].strip()})"
@@ -322,7 +473,7 @@ def main():
         j = score_job(j)
         if not j or j["score"] < MIN_SCORE:
             continue
-        j["first_seen"] = old.get(j["url"], {}).get("first_seen", iso(NOW))
+        j["first_seen"] = (old.get(j["url"]) or old_keys.get(key) or {}).get("first_seen", iso(NOW))
         j.pop("tags_raw", None)
         desc = j.pop("description", "")
         j["summary"] = desc[:280] + ("…" if len(desc) > 280 else "")
@@ -330,7 +481,10 @@ def main():
 
     # vaga antiga que sumiu da fonte mas ainda e recente continua na lista
     for url, j in old.items():
-        if url not in result and j.get("posted", "") >= (limit if j.get("source_key") != "cgconnect" else iso(NOW - timedelta(days=120))) and not status.get(j.get("source_key", ""), {}).get("ok", True):
+        src = j.get("source_key", "")
+        lim = iso(NOW - timedelta(days=KEEP_DAYS.get(src, MAX_AGE_DAYS)))
+        if (not status.get(src, {}).get("ok", True) and url not in result
+                and job_key(j) not in seen and j.get("posted", "") >= lim):
             result[url] = j
 
     jobs = sorted(result.values(), key=lambda x: x["posted"], reverse=True)

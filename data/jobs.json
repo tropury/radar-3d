@@ -1,29 +1,89 @@
 {
- "updated": "2026-12-23T16:59:07Z",
+ "updated": "2026-12-24T15:10:46Z",
  "sources": {
+  "theboundary": {
+   "nome": "The Boundary",
+   "site": "https://theboundary.teamtailor.com/jobs",
+   "ok": true,
+   "lidas": 13
+  },
+  "indg": {
+   "nome": "INDG",
+   "site": "https://jobs.indg.com",
+   "ok": true,
+   "lidas": 15
+  },
+  "journey": {
+   "nome": "Journey",
+   "site": "https://job-boards.greenhouse.io/journey",
+   "ok": true,
+   "lidas": 8
+  },
+  "oliver": {
+   "nome": "OLIVER",
+   "site": "https://job-boards.greenhouse.io/oliver",
+   "ok": true,
+   "lidas": 44
+  },
+  "unispace": {
+   "nome": "Unispace",
+   "site": "https://job-boards.greenhouse.io/unispace",
+   "ok": true,
+   "lidas": 5
+  },
+  "slantis.na": {
+   "nome": "slantis",
+   "site": "https://slantis.na.teamtailor.com/jobs",
+   "ok": true,
+   "lidas": 16
+  },
+  "utopia-life-worth-living": {
+   "nome": "Utopia",
+   "site": "https://apply.workable.com/utopia-life-worth-living/",
+   "ok": false,
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
   "cgconnect": {
+   "nome": "CG Connect (Chaos)",
+   "site": "https://cgconnect.chaos.com/jobs",
    "ok": true,
    "lidas": 64
   },
+  "artstation": {
+   "nome": "ArtStation",
+   "site": "https://www.artstation.com/jobs",
+   "ok": true,
+   "lidas": 3
+  },
   "remoteok": {
+   "nome": "RemoteOK",
+   "site": "https://remoteok.com",
    "ok": true,
    "lidas": 100
   },
   "remotive": {
+   "nome": "Remotive",
+   "site": "https://remotive.com",
    "ok": true,
    "lidas": 12
   },
   "himalayas": {
+   "nome": "Himalayas",
+   "site": "https://himalayas.app",
    "ok": true,
-   "lidas": 97
+   "lidas": 95
   },
   "wwr": {
+   "nome": "We Work Remotely",
+   "site": "https://weworkremotely.com",
    "ok": true,
-   "lidas": 36
+   "lidas": 35
   },
   "jobicy": {
+   "nome": "Jobicy",
+   "site": "https://jobicy.com",
    "ok": true,
-   "lidas": 32
+   "lidas": 26
   }
  },
  "jobs": [
@@ -53,16 +113,39 @@
    "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Architectural & Interior…"
   },
   {
-   "title": "Senior Architectural Visualisation Artist (Freelance)",
+   "title": "Senior Architectural Visualisation Artist",
+   "url": "https://theboundary.teamtailor.com/jobs/8117194-senior-architectural-visualisation-artist",
+   "location": "Auckland, New Zealand",
+   "type": "",
+   "posted": "2026-07-23",
+   "remote": false,
    "company": "The Boundary",
-   "url": "https://himalayas.app/companies/theboundary/jobs/senior-architectural-visualisation-artist-freelance?utm_source=api",
-   "location": "New Zealand",
-   "type": "Contractor",
-   "posted": "2026-11-19",
-   "salary": "",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
+   "currency": "NZD",
+   "currency_source": "informada",
+   "tags": [
+    "Corona",
+    "3ds Max",
+    "ArchViz",
+    "Unreal",
+    "IA",
+    "Fotorrealismo"
+   ],
+   "score": 100,
+   "first_seen": "2026-12-24",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
+  },
+  {
+   "title": "Senior Architectural Visualisation Artist (Freelance)",
+   "url": "https://theboundary.teamtailor.com/jobs/7526022-senior-architectural-visualisation-artist-freelance",
+   "location": "Auckland, New Zealand",
+   "type": "",
+   "posted": "2026-04-08",
    "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
+   "company": "The Boundary",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
    "currency": null,
    "currency_source": null,
    "tags": [
@@ -75,6 +158,48 @@
    ],
    "score": 100,
    "first_seen": "2026-12-08",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
+  },
+  {
+   "title": "Mid-level Artist - Architectural Visualisation",
+   "url": "https://theboundary.teamtailor.com/jobs/8325705-mid-level-artist-architectural-visualisation",
+   "location": "Porto, Portugal",
+   "type": "",
+   "posted": "2026-09-04",
+   "remote": false,
+   "company": "The Boundary",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "Corona",
+    "3ds Max",
+    "ArchViz"
+   ],
+   "score": 95,
+   "first_seen": "2026-12-24",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
+  },
+  {
+   "title": "Mid-level Artist - Architectural Visualisation",
+   "url": "https://theboundary.teamtailor.com/jobs/8325678-mid-level-artist-architectural-visualisation",
+   "location": "London, United Kingdom",
+   "type": "",
+   "posted": "2026-09-04",
+   "remote": false,
+   "company": "The Boundary",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
+   "currency": "GBP",
+   "currency_source": "estimada",
+   "tags": [
+    "Corona",
+    "3ds Max",
+    "ArchViz"
+   ],
+   "score": 94,
+   "first_seen": "2026-12-24",
    "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
   },
   {
@@ -98,6 +223,71 @@
    "score": 90,
    "first_seen": "2026-12-08",
    "summary": "This is a remote position. The 3D Visualizer will create state-of-the-classrendered3D views and walkthroughs – Interior and Exterior toshowcase Tejjy Inc. ’s services using high-quality BIM & construction licensed software strictly with the use of original images. Follow inputs f…"
+  },
+  {
+   "title": "Junior Artist - Architectural Visualisation",
+   "url": "https://theboundary.teamtailor.com/jobs/8325658-junior-artist-architectural-visualisation",
+   "location": "Porto, Portugal",
+   "type": "",
+   "posted": "2026-09-04",
+   "remote": false,
+   "company": "The Boundary",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "ArchViz",
+    "Produto/Interiores",
+    "Fotorrealismo"
+   ],
+   "score": 85,
+   "first_seen": "2026-12-24",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
+  },
+  {
+   "title": "Junior Artist - Architectural Visualisation",
+   "url": "https://theboundary.teamtailor.com/jobs/8325640-junior-artist-architectural-visualisation",
+   "location": "London, United Kingdom",
+   "type": "",
+   "posted": "2026-09-04",
+   "remote": false,
+   "company": "The Boundary",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
+   "currency": "GBP",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "ArchViz",
+    "Produto/Interiores",
+    "Fotorrealismo"
+   ],
+   "score": 84,
+   "first_seen": "2026-12-24",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
+  },
+  {
+   "title": "3D Technician - Architectural Visualisation @ The Boundary",
+   "url": "https://theboundary.teamtailor.com/jobs/8944446-3d-technician-architectural-visualisation-the-boundary",
+   "location": "London, United Kingdom",
+   "type": "",
+   "posted": "2026-12-24",
+   "remote": false,
+   "company": "The Boundary",
+   "source": "The Boundary (site do estúdio)",
+   "source_key": "theboundary",
+   "currency": "GBP",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "ArchViz",
+    "Produto/Interiores"
+   ],
+   "score": 79,
+   "first_seen": "2026-12-24",
+   "summary": "About Us For over two decades, The Boundary has been at the forefront of digital excellence. With a global team of 150+ experts across London, New York, Dubai, and Auckland, we partner with the world's leading developers to deliver unparalleled architectural storytelling. Founded…"
   },
   {
    "title": "3D Modeler",
@@ -144,6 +334,53 @@
    "summary": "我们正在招聘一名 3D 产品可视化设计师，为 AI 消费硬件制作高质量静帧、产品页面图、广告素材和发布视觉。你会从 CAD/STP、CMF 方向和不完整的设计输入出发，快速产出可信、精致、可复用的渲染资产。 工作职责 • 清理 CAD/STP 模型并建立适合渲染的场景、材质、灯光和摄像机。 • 制作白底产品图、生活方式场景、细节特写、分解图和电商 PDP 资产。 • 准确表达塑料、金属、玻璃、织物、半透明和表面处理。 • 根据工厂样品和反馈快速调整 CMF、比例和细节。 • 交付有组织的源文件、纹理和可复用场景。 任职要求 • 提供消费电子或产品可视化作…"
   },
   {
+   "title": "3D Generalist (Talent Pool)",
+   "url": "https://jobs.indg.com/o/3d-generalist-talent-pool",
+   "location": "Amsterdam, Netherlands",
+   "type": "banco de talentos",
+   "posted": "2026-10-13",
+   "salary": "",
+   "remote": true,
+   "company": "INDG",
+   "source": "INDG (site do estúdio)",
+   "source_key": "indg",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "Phoenix FD",
+    "TyFlow",
+    "Photoshop",
+    "IA"
+   ],
+   "score": 67,
+   "first_seen": "2026-12-24",
+   "summary": "Please note, this listing is not for an immediate open position but for our Talent Pool 3D Generalists. We are experiencing exciting growth and as such we are seeking a 3D Generalist with a minimum of 5-7 years of experience and an extensive background specifically in product adv…"
+  },
+  {
+   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
+   "url": "https://jobs.indg.com/o/cgi-automotive-artist-3ds-max-v-ray-1",
+   "location": "Amsterdam, Netherlands",
+   "type": "",
+   "posted": "2026-09-23",
+   "salary": "",
+   "remote": true,
+   "company": "INDG",
+   "source": "INDG (site do estúdio)",
+   "source_key": "indg",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "3ds Max",
+    "Produto/Interiores",
+    "Photoshop",
+    "IA"
+   ],
+   "score": 67,
+   "first_seen": "2026-12-24",
+   "summary": "INDG creates digital twins and CGI content systems for global product brands. In our Automotive vertical, that means turning complex vehicle data into images and animations that can represent a car across configurators, launch campaigns, print, exhibitions, and promotional videos…"
+  },
+  {
    "title": "3D Visualization & Spatial Designer Job (Remote, Remote, US)",
    "company": "Armstrong World Industries",
    "url": "https://himalayas.app/companies/armstrong-world-industries/jobs/3d-visualization-spatial-designer-job-remote-remote-us?utm_source=api",
@@ -163,6 +400,28 @@
    "score": 60,
    "first_seen": "2026-12-20",
    "summary": "Primary location: Remote or Lancaster, PA Relocation offered: No Employment status: Full-Time Travel: <10% Non-compete: No Location: Fully remote or in Lancaster, PA if close to headquarters The estimated base salary range for this role is $65,000 to $80,000 per year. Individual …"
+  },
+  {
+   "title": "Unreal Artist",
+   "url": "https://job-boards.greenhouse.io/journey/jobs/5023335007",
+   "location": "Cape Town",
+   "type": "",
+   "posted": "2026-01-28",
+   "company": "Journey",
+   "source": "Journey (site do estúdio)",
+   "source_key": "journey",
+   "currency": null,
+   "currency_source": null,
+   "remote": false,
+   "tags": [
+    "3ds Max",
+    "ArchViz",
+    "Produto/Interiores",
+    "Unreal"
+   ],
+   "score": 58,
+   "first_seen": "2026-12-24",
+   "summary": "About the Role: Role Overview We are looking to work with a new Real-Time Unreal Artist for the Built Environment (Architecture, Engineering, and Construction - AEC) - this is a specialized role that bridges the gap between traditional architectural design and high-end game engin…"
   },
   {
    "title": "3D Generalist - AI Model Specialist",
@@ -269,27 +528,6 @@
    "summary": "As part of our continued growth, Neo Group is recruiting on behalf of one of our local partners , leveraging our network of 1,400 talented professionals across 10+ countries. Together, we are committed to delivering innovative, data-driven solutions that empower our clients and f…"
   },
   {
-   "title": "Technical CGI Lead - Fashion",
-   "company": "INDG",
-   "url": "https://himalayas.app/companies/indg/jobs/technical-cgi-lead-fashion?utm_source=api",
-   "location": "Netherlands",
-   "type": "Full Time",
-   "posted": "2026-11-30",
-   "salary": "",
-   "remote": true,
-   "source": "Himalayas",
-   "source_key": "himalayas",
-   "currency": "EUR",
-   "currency_source": "estimada",
-   "tags": [
-    "Produto/Interiores",
-    "Fotorrealismo"
-   ],
-   "score": 48,
-   "first_seen": "2026-12-08",
-   "summary": "At INDG , we create photoreal digital content for brands like Adidas, On Running, Puma, Wilson, and Hugo Boss. We're looking for a Technical CGI Lead to supervise and own the technical side of how we get there - across CGI, AI, pipeline, and process. You see the whole picture, fr…"
-  },
-  {
    "title": "3D Render Artist",
    "company": "Bold AI",
    "url": "https://himalayas.app/companies/bold-ai/jobs/3d-render-artist?utm_source=api",
@@ -309,6 +547,27 @@
    "score": 48,
    "first_seen": "2026-12-08",
    "summary": "Company Overview: Bold AI is an AI transformation company. We help enterprises use AI to change how they work, get found inside AI answers, and create content at scale. We build the platforms that make it real. Role Overview: As a 3D Render Artist on Bold AI 's Flywheel team, you…"
+  },
+  {
+   "title": "Technical CGI Lead - Fashion",
+   "url": "https://jobs.indg.com/o/technical-cgi-lead-fashion",
+   "location": "Amsterdam, Netherlands",
+   "type": "",
+   "posted": "2026-09-25",
+   "salary": "",
+   "remote": true,
+   "company": "INDG",
+   "source": "INDG (site do estúdio)",
+   "source_key": "indg",
+   "currency": "EUR",
+   "currency_source": "estimada",
+   "tags": [
+    "Produto/Interiores",
+    "Fotorrealismo"
+   ],
+   "score": 48,
+   "first_seen": "2026-12-08",
+   "summary": "At INDG, we create photoreal digital content for brands like Adidas, On Running, Puma, Wilson, and Hugo Boss. We're looking for a Technical CGI Lead to supervise and own the technical side of how we get there - across CGI, AI, pipeline, and process. You see the whole picture, fro…"
   },
   {
    "title": "CGI Lighting Artist",
@@ -371,12 +630,12 @@
    "summary": "Position: Rendering Artist Position Overview We are looking for a skilled Rendering Artist who can take existing Canva presentations and transform the concepts into professional, realistic designs and renderings using SketchUp, V-Ray, CAD, and Revit . The ideal candidate has stro…"
   },
   {
-   "title": "3D Environment Artist",
-   "company": "Streamline Studios",
-   "url": "https://himalayas.app/companies/streamline-studios/jobs/3d-environment-artist?utm_source=api",
-   "location": "Malaysia",
-   "type": "Contractor",
-   "posted": "2026-11-19",
+   "title": "3D Environment Artist (Unreal)",
+   "company": "Naisense Solutions Inc",
+   "url": "https://himalayas.app/companies/naisense-solutions-inc/jobs/3d-environment-artist-unreal?utm_source=api",
+   "location": "Canada",
+   "type": "Full Time",
+   "posted": "2026-12-24",
    "salary": "",
    "remote": true,
    "source": "Himalayas",
@@ -389,8 +648,8 @@
     "Photoshop"
    ],
    "score": 41,
-   "first_seen": "2026-12-08",
-   "summary": "About Us Streamline Media Group is a 25-year creative development studio specializing in full video game development, co-development, publishing, and interactive digital asset production. We have shipped titles across every major platform for clients, including Sony, Microsoft, a…"
+   "first_seen": "2026-12-24",
+   "summary": "You will be responsible for building high-fidelity geo-typical and geo-specific 3D terrain and environments for autonomous vehicle engineering based on Unreal Engine. We are looking for a polyvalent 3D artist with a focus on terrain and environment modelling and who can also supp…"
   },
   {
    "title": "Architecture Visualization Illustrator",
