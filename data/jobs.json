@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:10:46Z",
+ "updated": "2026-12-24T15:11:15Z",
  "sources": {
   "theboundary": {
    "nome": "The Boundary",
@@ -40,8 +40,8 @@
   "utopia-life-worth-living": {
    "nome": "Utopia",
    "site": "https://apply.workable.com/utopia-life-worth-living/",
-   "ok": false,
-   "erro": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "lidas": 151
   },
   "cgconnect": {
    "nome": "CG Connect (Chaos)",
