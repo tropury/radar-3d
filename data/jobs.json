@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:59:05Z",
+ "updated": "2026-12-25T17:00:15Z",
  "sources": {
   "theboundary": {
    "nome": "The Boundary",
@@ -53,7 +53,7 @@
    "nome": "ArtStation",
    "site": "https://www.artstation.com/jobs",
    "ok": true,
-   "lidas": 3
+   "lidas": 2
   },
   "remoteok": {
    "nome": "RemoteOK",
@@ -71,7 +71,7 @@
    "nome": "Himalayas",
    "site": "https://himalayas.app",
    "ok": true,
-   "lidas": 95
+   "lidas": 97
   },
   "wwr": {
    "nome": "We Work Remotely",
@@ -83,7 +83,7 @@
    "nome": "Jobicy",
    "site": "https://jobicy.com",
    "ok": true,
-   "lidas": 26
+   "lidas": 30
   }
  },
  "jobs": [
@@ -628,6 +628,28 @@
    "score": 45,
    "first_seen": "2026-12-08",
    "summary": "Position: Rendering Artist Position Overview We are looking for a skilled Rendering Artist who can take existing Canva presentations and transform the concepts into professional, realistic designs and renderings using SketchUp, V-Ray, CAD, and Revit . The ideal candidate has stro…"
+  },
+  {
+   "title": "3D Environment Artist",
+   "company": "Streamline Studios",
+   "url": "https://himalayas.app/companies/streamline-studios/jobs/3d-environment-artist?utm_source=api",
+   "location": "Malaysia",
+   "type": "Contractor",
+   "posted": "2026-12-24",
+   "salary": "",
+   "remote": true,
+   "source": "Himalayas",
+   "source_key": "himalayas",
+   "currency": null,
+   "currency_source": null,
+   "tags": [
+    "3ds Max",
+    "Unreal",
+    "Photoshop"
+   ],
+   "score": 41,
+   "first_seen": "2026-12-25",
+   "summary": "About Us Streamline Media Group is a 25-year creative development studio specializing in full video game development, co-development, publishing, and interactive digital asset production. We have shipped titles across every major platform for clients, including Sony, Microsoft, a…"
   },
   {
    "title": "3D Environment Artist (Unreal)",
