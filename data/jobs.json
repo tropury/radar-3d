@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:46:51Z",
+ "updated": "2026-12-28T20:34:48Z",
  "sources": {
   "theboundary": {
    "nome": "The Boundary",
@@ -65,7 +65,7 @@
    "nome": "Remotive",
    "site": "https://remotive.com",
    "ok": true,
-   "lidas": 11
+   "lidas": 10
   },
   "himalayas": {
    "nome": "Himalayas",
@@ -77,13 +77,13 @@
    "nome": "We Work Remotely",
    "site": "https://weworkremotely.com",
    "ok": true,
-   "lidas": 31
+   "lidas": 29
   },
   "jobicy": {
    "nome": "Jobicy",
    "site": "https://jobicy.com",
    "ok": true,
-   "lidas": 37
+   "lidas": 40
   }
  },
  "jobs": [
