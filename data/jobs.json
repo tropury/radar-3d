@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:02:15Z",
+ "updated": "2026-12-29T17:40:14Z",
  "sources": {
   "theboundary": {
    "nome": "The Boundary",
@@ -23,7 +23,7 @@
    "nome": "OLIVER",
    "site": "https://job-boards.greenhouse.io/oliver",
    "ok": true,
-   "lidas": 44
+   "lidas": 45
   },
   "unispace": {
    "nome": "Unispace",
@@ -83,7 +83,7 @@
    "nome": "Jobicy",
    "site": "https://jobicy.com",
    "ok": true,
-   "lidas": 40
+   "lidas": 44
   }
  },
  "jobs": [
